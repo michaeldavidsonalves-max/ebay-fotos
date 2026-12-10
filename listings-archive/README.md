@@ -7,7 +7,7 @@ do repo = tudo que precisa pra recriar os anúncios do zero em outra conta.
 
 ## 📋 Lista master
 
-**[`MASTER-anuncios-ebay.xlsx`](MASTER-anuncios-ebay.xlsx)** (também em [`.csv`](MASTER-anuncios-ebay.csv)): **1 linha por PRODUTO, sem repetidos** (408 produtos únicos). Traz título, preço, condição, UPC, status no eBay, ItemID, lote de origem, capa, descrição e observações. Para reanunciar, filtre o que quer subir e use a linha pronta na planilha do lote (coluna I). A aba **Excluídos** guarda as 13 cópias repetidas (mesmo produto já ao vivo com outro SKU) e os 8 itens removidos do Star Wars v2. Para regenerar: `gerar_master_dados.py` e depois `gerar_master_planilha.py`.
+**[`MASTER-anuncios-ebay.xlsx`](MASTER-anuncios-ebay.xlsx)** (também em [`.csv`](MASTER-anuncios-ebay.csv)): **1 linha por PRODUTO, sem repetidos** (436 produtos únicos, regenerado em 2026-12-09). Traz título, preço, condição, UPC, status no eBay, ItemID, lote de origem, capa, descrição e observações. Para reanunciar, filtre o que quer subir e use a linha pronta na planilha do lote (coluna I). A aba **Excluídos** guarda as cópias repetidas (mesmo produto já ao vivo com outro SKU) e os itens removidos do Star Wars v2. Para regenerar: `gerar_master_dados.py` e depois `gerar_master_planilha.py`.
 Situação em 25/11/2026: 267 ao vivo e 141 não confirmados (conferir no Seller Hub). ⚠ Peni Parker aparece 2x ao vivo com o mesmo UPC; conferir e encerrar um.
 
 ## Lotes arquivados
